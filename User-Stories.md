@@ -1,4 +1,4 @@
-## Portfolio
+## Portfolio (MVP)
 #### Create 
   *  As a user I would like to be able to buy stocks from this application. 
 #### Read
@@ -8,7 +8,7 @@
 #### Delete
   *  As a user I do not want to see the assets that I no longer own in my portfolio.
 
-### Watchlist (MVP)
+## Watchlist (MVP)
 #### Create 
   *  As a user I want to add my speculative stocks into a list. 
 #### Read
@@ -19,16 +19,17 @@
 #### Delete
   *  As a user I want to be able to delete a watchlist I no longer need. 
 
-### Buying power
+## Buying power/Transactions
 #### Create 
   *  As a user I want to be able to add buying power into my account.
 #### Read
-  *  As a user I want to be able to see how much buying power I have available. 
+  *  As a user I want to be able to see how much buying power I have available.
+    *  I also want to be able to see all my transfers when in my profile's transfer page.  
 #### Edit
   *  As a user I want to be add or remove as much buying power whenever I want. 
 #### Delete
   *  As a user I want to be able to transfer out all out of buying power to my bank. 
 
-### Search (bonus)
+## Search (bonus)
 #### Read
   *  As a user I want to be able to see filter the app for tickers I am specifically looking for.
