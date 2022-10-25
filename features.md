@@ -15,7 +15,7 @@
   *  Delete (Remove assets from the existing watchlist/be able to remove watchlist)
 
 ## Stretch Goal Features
-* Buying power
+* Buying Power
   *  Create (Transfer buying power into app)
   *  Read (Display available buying power for this account)
   *  Edit (Update buying power after each transaction)
