@@ -18,7 +18,6 @@
   *  Create (Transfer buying power into app)
   *  Read (Display available buying power for this account)
   *  Edit (Update buying power after each transaction)
-  *  Delete (Remove buying power from account/transfer buying power back to bank or other entity) 
 
 * Profiles
   *  Create (Make a different account)
