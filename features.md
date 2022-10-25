@@ -1,6 +1,5 @@
 # Capstone Application Features
 
-## Full CRUD Features
 ## MVP Features
 * Portfolio
   *  Create (Buy stock/crypto)
