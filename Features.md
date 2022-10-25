@@ -2,28 +2,21 @@
 
 ## MVP Features
 * Portfolio
-  *  Create (Buy stock/crypto)
-  *  Read (Display current assets in dashboard)
-  *  Edit (Sell assets owned in portfolio)
-  *  Delete (Remove asset from portfolio when quantity owned is 0)
+  *  Create (A user can make various amounts of portfolios and buy assets for the portfolio)
+  *  Read (Display current assets in the portfolio)
+  *  Edit (Change the name of the portfolio and sell the assets within the portfolio)
+  *  Delete (Remove a portfolio that is no longer needed)
 
 * Watchlist
-  *  Create (Add assets to a watchlist)
+  *  Create (Add assets to a watchlist for a specific portfolio)
   *  Read (Display the assets in certain watchlist)
-  *  Edit (Add new assets to existing watchlist/change the name of the watchlist)
-  *  Delete (Remove assets from the existing watchlist/be able to remove watchlist)
+  *  Delete (Remove assets from the watchlist)
 
 ## Stretch Goal Features
 * Buying Power/Transactions
   *  Create (Transfer buying power into app)
   *  Read (Display available buying power for this account)
   *  Edit (Update buying power after each transaction)
-
-* Profiles
-  *  Create (Make a different account)
-  *  Read (Display all accounts made by user)
-  *  Edit 
-  *  Delete (Remove a single or all account made by the user) 
 
 ## Bonus Features
 * Search 
