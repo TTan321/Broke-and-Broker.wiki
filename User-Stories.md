@@ -1,10 +1,8 @@
-## Capstone User Stories
-
-### Portfolio (MVP)
+## Portfolio
 #### Create 
   *  As a user I would like to be able to buy stocks from this application. 
 #### Read
-  *  As a user I want to see the assets that I own 
+  *  As a user I want to see the assets that I own.  
 #### Edit
   *  As a user I want to be able sell the assets that I own in this application.
 #### Delete
