@@ -1,23 +1,22 @@
 ## Portfolio (MVP)
 #### Create 
-  *  As a user I would like to be able to buy stocks from this application. 
+  *  As a user I would like to be able to make different portfolios to test different trading strategies. 
+  *  As a user I want to also be able to buy assets in my different portfolios.
 #### Read
-  *  As a user I want to see the assets that I own.  
+  *  As a user I want to see the assets that I own in each of my different portfolios.  
 #### Edit
-  *  As a user I want to be able sell the assets that I own in this application.
+  *  As a user I want to be able change the names of my portfolios.
+  *  As a user I also want to be able to sell the assets I own in my portfolio.
 #### Delete
-  *  As a user I do not want to see the assets that I no longer own in my portfolio.
+  *  As a user I want to be able to delete my portfolio.
 
 ## Watchlist (MVP)
 #### Create 
-  *  As a user I want to add my speculative stocks into a list. 
+  *  As a user I want to keep an eye on my speculative stocks in a list for my specific portfolio. 
 #### Read
-  *  As a user I want to be able to see all the assets I had put into a watchlist.
-#### Edit
-  *  As a user I want to be remove assets I am no longer interested in from my watchlist.
-  *  As a user I want to be able to change the name of my watchlist I have already made. 
+  *  As a user I want to be able to see all the assets I had put into my watchlist. 
 #### Delete
-  *  As a user I want to be able to delete a watchlist I no longer need. 
+  *  As a user I want to be able to remove assets I no longer have interest in from portfolio. 
 
 ## Buying power/Transactions
 #### Create 
