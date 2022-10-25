@@ -1,2 +1,2 @@
 
-![capstone-schema](https://user-images.githubusercontent.com/104934632/197895627-6235d3fb-d993-49ea-b3b5-0f4578eac5c3.PNG)
+![capstone-schema](https://user-images.githubusercontent.com/104934632/197899972-5d456003-5c07-4e3a-aefe-7a0f589f82be.PNG)
