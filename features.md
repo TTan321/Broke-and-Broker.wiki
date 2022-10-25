@@ -21,12 +21,6 @@ MVP Features
   *  Delete (Remove buying power from account/transfer buying power back to bank or other entity) 
 
 
-
-(bonus)
-* assets (stocks/crypto)
-  *  Create (New stock is offered)
-  *  Delete (Stock/ticker is no longer active)
-
 * search 
   *  Create (Add target search parameter to look up)
   *  Read (Display similar and or target assets)
