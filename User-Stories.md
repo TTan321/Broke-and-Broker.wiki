@@ -8,26 +8,24 @@
   *  As a user I want to be able change the names of my portfolios.
   *  As a user I also want to be able to sell the assets I own in my portfolio.
 #### Delete
-  *  As a user I want to be able to delete my portfolio.
+  *  As a user I want to be able to a delete portfolio I no longer want to use.
 
 ## Watchlist (MVP)
 #### Create 
-  *  As a user I want to keep an eye on my speculative stocks in a list for my specific portfolio. 
+  *  As a user I want to add speculative stocks into a list for my specific portfolio. 
 #### Read
   *  As a user I want to be able to see all the assets I had put into my watchlist. 
 #### Delete
   *  As a user I want to be able to remove assets I no longer have interest in from portfolio. 
 
-## Buying power/Transactions
+## Buying power/Transactions (Stretch Goal)
 #### Create 
   *  As a user I want to be able to add buying power into my account.
 #### Read
   *  As a user I want to be able to see how much buying power I have available.
-    *  I also want to be able to see all my transfers when in my profile's transfer page.  
+  *  I also want to be able to see all my transfers when in my profile's transfer page.  
 #### Edit
-  *  As a user I want to be add or remove as much buying power whenever I want. 
-#### Delete
-  *  As a user I want to be able to transfer out all out of buying power to my bank. 
+  *  As a user I want to be able to add more or remove as much buying power from account whenever I want.  
 
 ## Search (bonus)
 #### Read
